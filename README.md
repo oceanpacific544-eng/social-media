@@ -6,6 +6,9 @@
   <a href="https://ais-pre-zw4qn3fwxsaebyeuvzry34-242073493043.asia-east1.run.app" target="_blank">
     <img src="https://img.shields.io/badge/LIVE_PREVIEW-Social_Media_App-00B4D8?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Project" />
   </a>
+  <a href="https://aistudio.google.com/apps/a20776d5-972a-4669-8f2d-d004203d942b?showAssistant=true&showPreview=true" target="_blank">
+    <img src="https://img.shields.io/badge/AI_STUDIO_APP-Open_Preview-8E75B2?style=for-the-badge&logo=google&logoColor=white" alt="AI Studio App" />
+  </a>
   <a href="https://github.com/oceanpacific544-eng/social-media" target="_blank">
     <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" />
   </a>
@@ -22,7 +25,7 @@
 ---
 
 ### 🚀 About Me & Current Work
-- 🔭 Currently building **Social Media App** — [Live App](https://ais-pre-zw4qn3fwxsaebyeuvzry34-242073493043.asia-east1.run.app) | [Repository](https://github.com/oceanpacific544-eng/social-media)
+- 🔭 Currently building **Social Media App** — [Live App](https://ais-pre-zw4qn3fwxsaebyeuvzry34-242073493043.asia-east1.run.app) | [AI Studio Preview](https://aistudio.google.com/apps/a20776d5-972a-4669-8f2d-d004203d942b?showAssistant=true&showPreview=true) | [Repository](https://github.com/oceanpacific544-eng/social-media)
 - 🌱 Currently learning **Operating Systems (OS)** & security fundamentals
 - 📝 Writing articles on **Hacking & Hacker Life**
 - 💬 Ask me about **Full-Stack Development** & web architecture
@@ -43,12 +46,7 @@
     <img src="https://img.shields.io/badge/Instagram-@345345p4m-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
-<a href="APNA_NAYA_LIVE_LINK_YAHAN_DALEIN" target="_blank">
-  <img src="https://img.shields.io/badge/LIVE_PREVIEW-Social_Media_App-00B4D8?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Project" />
-</a>
-<a href="APNA_NAYA_LIVE_LINK_YAHAN_DALEIN" target="_blank">
-  <img src="https://img.shields.io/badge/LIVE_PREVIEW-Social_Media_App-00B4D8?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Project" />
-</a>
+
 ---
 
 ### 🛠️ Languages & Tools
@@ -90,5 +88,5 @@
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
     <img src="https://github-profile-trophy.vercel.app/?username=oceanpacific544-eng&theme=radical&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-  </a>
+  </a>   
 </p>
