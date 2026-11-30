@@ -46,6 +46,9 @@
 <a href="APNA_NAYA_LIVE_LINK_YAHAN_DALEIN" target="_blank">
   <img src="https://img.shields.io/badge/LIVE_PREVIEW-Social_Media_App-00B4D8?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Project" />
 </a>
+<a href="APNA_NAYA_LIVE_LINK_YAHAN_DALEIN" target="_blank">
+  <img src="https://img.shields.io/badge/LIVE_PREVIEW-Social_Media_App-00B4D8?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Project" />
+</a>
 ---
 
 ### 🛠️ Languages & Tools
