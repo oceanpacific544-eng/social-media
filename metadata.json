@@ -1,0 +1,6 @@
+{
+  "name": "TeleCloud",
+  "description": "Cross-platform cloud messaging and social channels powered by PostgreSQL, real-time WebSocket sync, and multi-device JWT sessions.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
