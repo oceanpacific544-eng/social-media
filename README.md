@@ -6,6 +6,9 @@
   <a href="https://ais-pre-zw4qn3fwxsaebyeuvzry34-242073493043.asia-east1.run.app" target="_blank">
     <img src="https://img.shields.io/badge/LIVE_PREVIEW-Social_Media_App-00B4D8?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Project" />
   </a>
+  <a href="https://telecloud-1.ai.studio/" target="_blank">
+    <img src="https://img.shields.io/badge/TELECLOUD-Live_App-00BBF9?style=for-the-badge&logo=icloud&logoColor=white" alt="TeleCloud Live App" />
+  </a>
   <a href="https://aistudio.google.com/apps/a20776d5-972a-4669-8f2d-d004203d942b?showAssistant=true&showPreview=true" target="_blank">
     <img src="https://img.shields.io/badge/AI_STUDIO_APP-Open_Preview-8E75B2?style=for-the-badge&logo=google&logoColor=white" alt="AI Studio App" />
   </a>
@@ -26,11 +29,19 @@
 
 ### 🚀 About Me & Current Work
 - 🔭 Currently building **Social Media App** — [Live App](https://ais-pre-zw4qn3fwxsaebyeuvzry34-242073493043.asia-east1.run.app) | [AI Studio Preview](https://aistudio.google.com/apps/a20776d5-972a-4669-8f2d-d004203d942b?showAssistant=true&showPreview=true) | [Repository](https://github.com/oceanpacific544-eng/social-media)
+- ☁️ Also deployed **TeleCloud** — [Live App](https://telecloud-1.ai.studio/)
 - 🌱 Currently learning **Operating Systems (OS)** & security fundamentals
 - 📝 Writing articles on **Hacking & Hacker Life**
 - 💬 Ask me about **Full-Stack Development** & web architecture
 - ⚡ Fun fact: **Student developer balancing code & cybersecurity**
 - 📫 Reach me at: **oceanpacific544@gmail.com**
+
+---
+
+### ☁️ TeleCloud
+- **Live URL:** [telecloud-1.ai.studio](https://telecloud-1.ai.studio/)
+- **Platform:** AI Studio hosted web app
+- **Focus:** Cloud-style web workspace & experimentation
 
 ---
 
@@ -60,7 +71,7 @@
   <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="38" height="38"/></a>
   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="38" height="38"/></a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="38" height="38"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="38" height="38"/></a>
+  <a href="https://www.w3schools.com/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="38" height="38"/></a>
   <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="38" height="38"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="38" height="38"/></a>
   <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="38" height="38"/></a>
